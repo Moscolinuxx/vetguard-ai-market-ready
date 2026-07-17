@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Rabies",
+    "type": "Viral",
+    "transmission": "Usually through infected saliva after bites or scratches.",
+    "signs": ["aggression", "excessive salivation", "weakness", "paralysis", "difficulty swallowing"],
+    "prevention": ["Keep vaccination current", "avoid unknown aggressive dogs", "seek medical advice after bites"],
+    "action": "Urgent veterinary attention is required for suspected rabies signs or bite exposure."
+  },
+  {
+    "name": "Leptospirosis",
+    "type": "Bacterial",
+    "transmission": "Contact with contaminated urine, wet soil, stagnant water, or contaminated environments.",
+    "signs": ["fever", "vomiting", "weakness", "dehydration", "poor appetite"],
+    "prevention": ["avoid stagnant water", "clean urine safely", "control rodents", "discuss vaccination with a vet"],
+    "action": "Veterinary assessment is needed when fever, vomiting, weakness, or urine exposure is present."
+  },
+  {
+    "name": "Ringworm",
+    "type": "Fungal",
+    "transmission": "Direct skin contact or contact with contaminated bedding, grooming tools, and surfaces.",
+    "signs": ["skin lesions", "hair loss", "scaling", "itching"],
+    "prevention": ["wash hands after contact", "clean bedding", "avoid sharing grooming tools"],
+    "action": "Veterinary confirmation is recommended for skin lesions and hair loss."
+  },
+  {
+    "name": "Scabies",
+    "type": "Parasitic mite",
+    "transmission": "Close contact with affected dogs or contaminated bedding.",
+    "signs": ["intense itching", "hair loss", "crusting", "weak physical condition"],
+    "prevention": ["clean bedding", "treat affected dogs", "limit close contact until assessment"],
+    "action": "A vet should assess persistent itching, crusting, and hair loss."
+  },
+  {
+    "name": "Helminthosis",
+    "type": "Parasitic worm infection",
+    "transmission": "Exposure to contaminated faeces, soil, food, water, fleas, or infected hosts.",
+    "signs": ["diarrhea", "vomiting", "bloody stool", "weakness", "parasite presence"],
+    "prevention": ["regular deworming", "safe faeces disposal", "flea control", "hand hygiene"],
+    "action": "Deworming review and veterinary assessment are recommended when digestive or parasite signs appear."
+  }
+]
